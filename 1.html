@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang = "vi">
+
+<head>
+     <title>Bài tập bài 2</title>
+</head>
+
+<body>
+<h2> Câu 1 : Bài tập về thẻ video</h2>
+<p><b>Yêu cầu</b> : Tạo thư mục đặt tên là video, sau đó để video bất kỳ vào video thư mục đó. Tiếp theo, chèn video đó vào trang
+web bằng cách sử dụng thẻ video và thẻ nguồn. Video path có dạng tương đối (đường dẫn tương đối). Đặt kích thước video
+có chiều rộng bằng 720 và chiều cao bằng 405 (tỷ lệ tương đương 16/9).</p>
+
+<video width="720" height="405" controls>
+    <source src = "https://course-front-end-24.vercel.app/lessons/lesson-2/videos/video-1.mp4" type = "video/mp4">
+</video>
+<h2><b>Câu 2 </b>: Bài tập về bảng thẻ</h2>
+
+<p><b>Yêu cầu</b> : Dùng thẻ table, thead, tbody, tr, th, td đã được học để vẽ bảng sau:</p>
+
+<table>
+<style>
+    table,
+    th,
+    td {
+        border: 1px solid #ddd;
+    }
+
+    th,
+    td {
+        padding: 10px;
+    }
+</style>
+<thead width="100%">
+      <tr >
+        <th colspan="2">Hóa đơn số 1234</th>
+      <th colspan="2">Ngày 20/11/2022</th>
+      </tr>
+</thead>
+
+<tbody>
+    <tr>
+        <td colspan="2">
+            <p><b>Thông tin khách hàng</b></p>
+            <p>Họ tên: Đặng Phương Nam</p>
+            <p>Số điện thoại: 0123456789</p>
+            <p>Địa chỉ: số 123, đường Abc, Hà Nội</p>
+        </td>
+        <td colspan="2">
+            <p><b>Chuyển đơn hàng thông tin</b></p>
+            <p>Họ tên: Đặng Phương Nam</p>
+            <p>Số điện thoại: 0987654321</p>
+            <p>Địa chỉ: số 234, đường Xyz, thành phố Hà Nội.</p>
+        </td>
+    </tr>
+    <tr>
+        <th>Tên sản phẩm</th>
+        <th>Số lượng</th>
+        <th>Đơn giá</th>
+        <th>Thành tiền</th>
+    </tr>
+    <tr>
+       <td>Giày nam cao cấp </td>
+       <td>2</td>
+       <td>800.000đ</td>
+       <td>1.600.000đ</td>
+    </tr>
+    <tr>
+        <td>Giày nữ cao cấp </td>
+        <td>5</td>
+        <td>500.000đ</td>
+        <td>1.000.000đ</td>
+    </tr>
+    <tr>
+        <td colspan = "3"><b>Tạm tính</b></td>
+        <td>2.600.000</td>
+    </tr>
+    <tr>
+        <td colspan="3"><b>Thuế GTGT 10%</b></td>
+        <td>260.000đ</td>
+    </tr>
+    <tr>
+        <td colspan="3"><b>Tổng tiền</b></td>
+        <td>2.860.000đ</td>
+    </tr>
+    
+</tbody>
+
+</table>
+<h2>Câu 3: Bài tập về thẻ ul, ol, li</h2>
+<p><b>Yêu cầu 1</b>: Tạo danh sách sau khi sử dụng thẻ ul, li</p>
+<ul>
+    <li>Facebook</li>
+    <li>Twitter</li>
+    <li>Instagram</li>
+    <li>Youtube</li>
+</ul>
+<p><b>Yêu cầu 2</b> : Tạo danh sách sau khi sử dụng thẻ ol, li</p>
+<ol>
+    <li>Thời trang</li>
+    
+    
+    
+    <li>Công nghệ</li>
+    <li>Đồ điện tử</li>
+    <li>Đồ gia dụng</li>
+</ol>
+<p><b>Yêu cầu 3</b> :Tạo danh sách sau khi sử dụng thẻ ol, li. Có kiểu chữ La mã viết hoa</p>
+<ol type = "I">
+    <li>Thời trang</li>
+    <li>Công nghệ</li>
+    <li>Đồ điện tử</li>
+    <li>Đồ gia dụng</li>
+</ol>
+<p><b>Yêu cầu 4</b> : Tạo danh sách sau khi sử dụng thẻ ul, li</p>
+<ul style="list-style-type: square;">
+    <li>Xe ô tô:
+        <ul>
+            <li>BMW
+                <ul><li>BMW X5</li>
+                <li>BMW X7</li>
+                <li>BMW Z4</li>
+                <li>BMW M2</li></ul>
+                
+            </li>
+            <li>Audi
+                <ul>
+                    <li>Audi Q8</li>
+                    <li>Audi Q7 2020</li>
+                    <li>Audi Q3</li>
+                    <li>Audi A7</li>
+                </ul>
+            </li>
+            <li>Mercedes</li>
+            <li>Báo đốm
+                <ul>
+                    <li>Jaguar XF</li>
+                    <li>Jaguar XE</li>
+                    <li>Jaguar E Pace</li>
+                    <li>Jaguar I Pace</li>
+                </ul>
+            <li>Lamborghini</li>
+            </li>
+        </ul>
+    </li>
+
+    <li>xe đạp:
+        <ul style="list-style-type: disc;" >
+            <li style="color: black;">Người Apache</li>
+            <li style="color: black;">KTM</li>
+            <li style="color: black;">R15</li>
+            <li style="color: black;">Ducati</li>
+            <li style="color: black;">Harley-Davidson</li>
+        </ul>
+
+    </li>
+
+    <li>Máy bay:
+        <ul>
+            <li>Hãng hàng không Air India</li>
+            <li>Chàm</li>
+            <li>Vistara</li>
+            <li>GoAir</li>
+            <li>SpiceJet</li>
+        </ul>
+    </li>
+
+    <li>Tàu hỏa</li>
+    <li>Tàu thuyền</li>
+<!-- </ul>
+
+<ul type = "I">
+    <li>
+        <ul type = "A">
+
+        </ul>
+    </li>
+    <li>
+        <ul type="A">
+            <li>
+                <ul type = "i"></ul>
+            </li>
+        </ul>
+    </li>
+    <li></li>
+    <li></li>
+    <li></li> -->
+
+</ul>
+<p><b>Yêu cầu 5</b> : Tạo danh sách sau khi sử dụng thẻ ol, li</p>
+<ol type="I">
+    <li>Kỹ năng nền tảng
+        <ol type="A">
+            <li>Lệnh Unix</li>
+            <li>Trình chỉnh sửa thử nghiệm Vim</li>
+        </ol>
+    </li>
+
+    <li>HTML
+        <ol type="A">
+            <li>Trang tối thiểu</li>
+            <li>Tiêu đề</li>
+            <li>Các yếu tố</li>
+            <li>Danh sách
+                <ol type="i">
+                    <li>Không có thứ tự</li>
+                    <li>Đã đặt hàng</li>
+                    <li>Sự định nghĩa</li>
+                    <li>Lồng nhau</li>
+                </ol>
+            </li>
+            <li>Liên kết
+                <ol type="i">
+                    <li>Tuyệt đối</li>
+                    <li>Liên quan đến</li>
+                </ol>
+            </li>
+            <li>Hình ảnh</li>
+        </ol>
+    </li>
+
+    <li>CSS
+        <ol type="A">
+            <li>Giải phẫu</li>
+            <li>Bộ chọn cơ bản
+                <ol type="i">
+                    <li>Yếu tố</li>
+                    <li>Lớp học</li>
+                    <li>NHẬN DẠNG</li>
+                    <li>Nhóm</li>
+                </ol>
+            </li>
+            <li>DOM</li>
+            <li>Bộ chọn nâng cao</li>
+            <li>Mô hình hộp</li>
+        </ol>
+    </li>
+
+    <li>Lập trình
+        <ol type="A">
+            <li>Trần</li>
+            <li>JavaScript</li>
+        </ol>
+    </li>
+
+    <li>Cơ sở dữ liệu
+        <ol type="A">
+            <li>Tệp phẳng</li>
+            <li>Quan hệ</li>
+        </ol>
+    </li>
+</ol>
+
+<h2>Câu 4: Bài tập về iframe thẻ</h2>
+<p><b>Yêu cầu</b> : Nhúng bản đồ và nhúng video youtube bất kỳ vào trang web.</p>
+<iframe src="https://www.youtube.com/embed/pIsOTB43pXc?si=uWF7pFZDhYw1Dey6" width="560" height="315"></iframe>
+<br></br>
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d35433.65351528313!2d105.82977152751741!3d21.01250937058761!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3135aba15ec15d17%3A0x620e85c2cfe14d4c!2zTMSDbmcgQ2jhu6cgdOG7i2NoIEjhu5MgQ2jDrSBNaW5o!5e0!3m2!1svi!2s!4v1701925919729!5m2!1svi!2s" width="600" height="450"></iframe>
+
+</body>
+
+</html>
+
